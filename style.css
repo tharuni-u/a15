@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f8f6ef;
+    color: #38372e;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #bd7134;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #38372e;
+    font-size: 13px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.header-buttons a {
+    text-decoration: none;
+    color: #38372e;
+}
+
+button {
+    background: #c87937;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(120deg, #f8f1e5, #e8d8c1);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.5;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #c87937;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 17px;
+}
+/* Stats & Testimonial */
+
+.stats-testimonial {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 30px;
+    background: #faf8f3;
+}
+
+.stats {
+    display: flex;
+    gap: 50px;
+}
+
+.stat-item h2 {
+    color: #c87932;
+    font-size: 32px;
+}
+
+.stat-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+.testimonial {
+    background: #c87932;
+    color: white;
+    padding: 35px;
+    flex: 1;
+    text-align: center;
+}
+
+.testimonial button {
+    padding: 8px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: transparent;
+    cursor: pointer;
+}
+
+.testimonial .arrows {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+@media (max-width: 760px) {
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        overflow-x: auto;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .stats-testimonial {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 40px 6%;
+    }
+
+    .stats {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+}
